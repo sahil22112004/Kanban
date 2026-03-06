@@ -1,0 +1,173 @@
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+    width:100%;
+    height:70px;
+    background:#ffffff;
+    border-bottom:2px solid #e6e6e6;
+    box-shadow:0px 2px 10px rgba(0,0,0,0.08);
+}
+
+.header h1{
+    font-size:32px;
+    color:blueviolet;
+    font-weight:700;
+}
+
+.header button{
+    background:blueviolet;
+    border:none;
+    color:white;
+    padding:10px 22px;
+    border-radius:20px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.header button:hover{
+    background:#7a33c7;
+}
+
+
+.kanban-main-section{
+    width:100%;
+    min-height:calc(100vh - 70px);
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    padding:30px;
+    gap:25px;
+    background:#f5f6fa;
+}
+
+
+
+.taskcard{
+    width:420px;
+    height:72vh;
+    background:white;
+    border-radius:12px;
+    box-shadow:0 4px 20px rgba(0,0,0,0.08);
+    display:flex;
+    flex-direction:column;
+}
+
+.taskcard-header{
+    height:60px;
+    background:#7f5af0;
+    border-top-left-radius:12px;
+    border-top-right-radius:12px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.taskcard-header h1{
+    font-size:18px;
+    color:white;
+    font-weight:600;
+}
+
+.assigned-task-section{
+    flex:1;
+    width: 100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:15px;
+    padding:15px;
+    overflow-y:auto;
+    background:#f0f3ff;
+}
+
+
+
+.single-task-card{
+    width:100%;
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    box-shadow:0px 3px 10px rgba(0,0,0,0.08);
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    cursor:grab;
+    transition:0.2s;
+}   
+
+.single-task-card:hover{
+    transform:scale(1.02);
+}
+
+.single-task-card h3{
+    font-size:16px;
+    font-weight:600;
+}
+
+.single-task-card p{
+    font-size:14px;
+    color:#555;
+}
+
+.single-task-card span{
+    font-size:12px;
+    color:#7f5af0;
+    font-weight:600;
+}
+
+
+
+.add-Task-form{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:420px;
+    background:white;
+    border-radius:12px;
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    box-shadow:0px 10px 30px rgba(0,0,0,0.25);
+    z-index:1000;
+}
+
+
+
+.taskTitle-input-container{
+    width:100%;
+}
+
+.task-input-container{
+    width:100%;
+}
+
+.task-input-container textarea{
+    resize:none;
+}
+
+
+
+.add-Task-Form-Buttons{
+    display:flex;
+    gap:10px;
+}
+
+
+
+.form-btn{
+    background:transparent !important;
+    color:#444 !important;
+    border:1px solid #aaa !important;
+    border-radius:25px !important;
+    font-weight:600 !important;
+}
+
+.form-btn:hover{
+    background:#f2f2f2 !important;
+    border-color:#666 !important;
+}
